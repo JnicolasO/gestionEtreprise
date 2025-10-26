@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32">
+  <!-- Machine à tatouage stylisée -->
+  <!-- Cadre principal -->
+  <rect x="20" y="30" width="40" height="25" fill="none" stroke="#000" stroke-width="2" rx="2"/>
+  
+  <!-- Bobines -->
+  <rect x="25" y="35" width="8" height="8" fill="#000"/>
+  <rect x="47" y="35" width="8" height="8" fill="#000"/>
+  
+  <!-- Barre d'armature -->
+  <line x1="45" y1="25" x2="60" y2="40" stroke="#000" stroke-width="2"/>
+  
+  <!-- Poignée -->
+  <rect x="15" y="50" width="8" height="20" fill="#000" rx="2"/>
+  
+  <!-- Aiguille -->
+  <polygon points="15,70 20,65 20,75" fill="#000"/>
+  
+  <!-- Tube -->
+  <rect x="20" y="60" width="15" height="3" fill="#000"/>
+</svg>
+
+
